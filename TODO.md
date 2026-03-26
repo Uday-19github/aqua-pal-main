@@ -1,0 +1,1 @@
+# TODO: Git Fix Plan Steps&#10;&#10;1. [ ] Edit .gitignore to add ignores&#10;2. [ ] git rm --cached large files&#10;3. [ ] git commit "Remove large files, update .gitignore"&#10;4. [ ] git push&#10;5. [ ] Verify repo

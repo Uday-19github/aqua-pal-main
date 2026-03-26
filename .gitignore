@@ -22,3 +22,11 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Project-specific ignores
+backend/uploads/
+backend/aquapal.db
+bun.lockb
+**/node_modules/
+**/dist/
+.vscode/
